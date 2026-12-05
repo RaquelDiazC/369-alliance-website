@@ -175,8 +175,8 @@ export function priceLabel(product: Product): string {
   return "Quoted per engagement";
 }
 
-/** Invoice numbers are issued by Postgres (next_invoice_number); 369-00001. */
-export const INVOICE_NUMBER_PREFIX = "369-";
+/** Invoice numbers are issued by Postgres (next_invoice_number); 3SN-00001. */
+export const INVOICE_NUMBER_PREFIX = "3SN-";
 export const PROPOSAL_NUMBER_PREFIX = "P-";
 
 /** Default payment terms — 7 days, matching how the invoice copy reads. */
