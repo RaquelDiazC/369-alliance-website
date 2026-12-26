@@ -41,7 +41,7 @@ const CATCHALLS: Record<string, string> = {
   Waterproofing: "W3.1",
   "Fire Safety": "F9.1",
   Structure: "S5.1",
-  "Building Enclosure": "BE5.1_alt",
+  "Building Enclosure": "BE5.1",
   "Essential Services": "ES7.1",
 };
 
@@ -72,7 +72,7 @@ Match the photo against the INDEX below. Reply with ONLY this JSON (no markdown)
 Rules:
 - id MUST come from the INDEX. Max 3 findings, best first.
 - confidence high = the library condition is unambiguously visible; medium = consistent but a measurement/second angle would confirm; low = plausible only.
-- If something is clearly defective but no INDEX item fits, use the regime catch-all id: Waterproofing W3.1, Fire Safety F9.1, Structure S5.1, Building Enclosure BE5.1_alt, Essential Services ES7.1.
+- If something is clearly defective but no INDEX item fits, use the regime catch-all id: Waterproofing W3.1, Fire Safety F9.1, Structure S5.1, Building Enclosure BE5.1, Essential Services ES7.1.
 - If nothing is defective, findings = [].
 
 INDEX (id|regime|subcategory|defect):
